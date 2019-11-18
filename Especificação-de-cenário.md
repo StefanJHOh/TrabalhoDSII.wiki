@@ -82,3 +82,4 @@
 ![](https://github.com/StefanJHOh/TrabalhoDSII/blob/master/Prototipo.jpeg)
 
 # Diagrama de domínio do caso de uso
+![](https://github.com/StefanJHOh/TrabalhoDSII/blob/master/Diagrama%20de%20dom%C3%ADnio%20do%20caso%20de%20uso.jpg)
