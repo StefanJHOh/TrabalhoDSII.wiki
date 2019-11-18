@@ -113,11 +113,11 @@
     <td>3. Sistema identifica a quantidade, a validade e o produto</td>
   </tr>
  <tr>
-    <td></td>
-    <td>4. Sistema lista os produtos, a quantidade e validade dos produtos</td>
+    <td>4. Consumidor adiciona os produtos em seu devido lugar (geladeira ; estoque ; outros)</td>
+    <td>5. Sistema lista os produtos, a quantidade e validade dos produtos</td>
   </tr>
   <tr>
-    <td>5. Consumidor visualiza todos os produto em lista ou em fotos, a quantidade, a validade e o produto.</td>
+    <td>6. Consumidor visualiza todos os produto em lista ou em fotos, a quantidade, a validade e o produto.</td>
     <td></td>
   </tr>
 </table> `
