@@ -60,7 +60,7 @@
     <th>Ação sistema</th>
   </tr>
   <tr>
-    <td>1. Consumidor adiciona os produtos em seu devido lugar (geladeira ; estoque ; outros)</td>
+    <td>1. Consumidor adiciona os produtos em seu devido lugar (geladeira ; despensa ; outros)</td>
     <td>2. Sistema identifica a quantidade, a validade e o produto</td>
   </tr>
   <tr>
@@ -113,7 +113,7 @@
     <td>3. Sistema identifica a quantidade, a validade e o produto</td>
   </tr>
  <tr>
-    <td>4. Consumidor adiciona os produtos em seu devido lugar (geladeira ; estoque ; outros)</td>
+    <td>4. Consumidor adiciona os produtos em seu devido lugar (geladeira ; despensa ; outros)</td>
     <td>5. Sistema lista os produtos, a quantidade e validade dos produtos</td>
   </tr>
   <tr>
