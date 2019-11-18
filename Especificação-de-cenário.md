@@ -68,7 +68,7 @@
     <td>3. Sistema lista os produtos, a quantidade e validade dos produtos</td>
   </tr>
   <tr>
-    <td>4. Consumidor visualiza o produto em lista ou em fotos, a quantidade, a validade e o produto, em seu devido lugar (Geladeira ; estoque ; outros).</td>
+    <td>4. Consumidor visualiza o produto em lista ou em fotos, a quantidade, a validade e o produto, em seu devido lugar (Geladeira ; despensa ; outros).</td>
     <td></td>
   </tr>
 </table> `
