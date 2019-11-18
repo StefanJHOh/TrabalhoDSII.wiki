@@ -121,3 +121,6 @@
     <td></td>
   </tr>
 </table> `
+
+# Diagrama de sequência do fluxo principal
+
