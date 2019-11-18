@@ -73,7 +73,7 @@
   </tr>
 </table> `
 
-## Fluxo Alternativo
+## Fluxo Alternativo - Outros
 ` <table style="width:100%">
   <tr>
     <th>Ação ator</th>
@@ -89,6 +89,35 @@
   </tr>
   <tr>
     <td>4. Consumidor visualiza todos os produto em lista ou em fotos, a quantidade, a validade e o produto.</td>
+    <td></td>
+  </tr>
+</table> `
+
+
+## Fluxo Alternativo - Produto Não Encontrado
+` <table style="width:100%">
+  <tr>
+    <th>Ação ator</th>
+    <th>Ação sistema</th>
+  </tr>
+  <tr>
+    <td>1. Consumidor adiciona produto manualmente</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>2. Consumidor insere a quantidade, a validade e o nome do produto</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td>3. Sistema identifica a quantidade, a validade e o produto</td>
+  </tr>
+ <tr>
+    <td></td>
+    <td>4. Sistema lista os produtos, a quantidade e validade dos produtos</td>
+  </tr>
+  <tr>
+    <td>5. Consumidor visualiza todos os produto em lista ou em fotos, a quantidade, a validade e o produto.</td>
     <td></td>
   </tr>
 </table> `
