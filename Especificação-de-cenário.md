@@ -19,7 +19,7 @@
   </tr>
 </table> `
 
-## Casos de Consulta de estoque
+## Casos de Consulta lista de produtos
 ` <table style="width:100%">
   <tr>
     <th>Nome</th>
