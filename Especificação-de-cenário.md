@@ -60,7 +60,7 @@
     <th>Ação sistema</th>
   </tr>
   <tr>
-    <td>1. Consumidor adiciona os produtos em seu devido lugar (geladeira ; despensa ; outros)</td>
+    <td>1. Consumidor deseja visualizar os produtos em seu estoque (geladeira ; despensa ; outros)</td>
     <td>2. Sistema identifica a quantidade, a validade e o produto</td>
   </tr>
   <tr>
@@ -73,60 +73,7 @@
   </tr>
 </table> `
 
-## Fluxo Alternativo - Outros
-` <table style="width:100%">
-  <tr>
-    <th>Ação ator</th>
-    <th>Ação sistema</th>
-  </tr>
-  <tr>
-    <td>1. Consumidor adiciona todos os produtos em outros</td>
-    <td>2. Sistema identifica a quantidade, a validade e o produto</td>
-  </tr>
-  <tr>
-    <td></td>
-    <td>3. Sistema lista os produtos, a quantidade e validade dos produtos</td>
-  </tr>
-  <tr>
-    <td>4. Consumidor visualiza todos os produto em lista ou em fotos, a quantidade, a validade e o produto.</td>
-    <td></td>
-  </tr>
-</table> `
-
-
-## Fluxo Alternativo - Produto Não Encontrado
-` <table style="width:100%">
-  <tr>
-    <th>Ação ator</th>
-    <th>Ação sistema</th>
-  </tr>
-  <tr>
-    <td>1. Consumidor adiciona produto manualmente</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>2. Consumidor insere a quantidade, a validade e o nome do produto</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td>3. Sistema identifica a quantidade, a validade e o produto</td>
-  </tr>
- <tr>
-    <td>4. Consumidor adiciona os produtos em seu devido lugar (geladeira ; despensa ; outros)</td>
-    <td>5. Sistema lista os produtos, a quantidade e validade dos produtos</td>
-  </tr>
-  <tr>
-    <td>6. Consumidor visualiza todos os produto em lista ou em fotos, a quantidade, a validade e o produto.</td>
-    <td></td>
-  </tr>
-</table> `
-
 # Diagrama de sequência do fluxo principal
 ![](https://github.com/StefanJHOh/TrabalhoDSII/blob/master/Diagrama%20de%20sequencia%201.jpg)
 ![](https://github.com/StefanJHOh/TrabalhoDSII/blob/master/Diagrama%20de%20sequencia%201(1).jpg)
 ![](https://github.com/StefanJHOh/TrabalhoDSII/blob/master/Diagrama%20de%20sequencia%201(2).jpg)
-
-# Diagrama de sequência dos fluxos alternativos
-![](https://github.com/StefanJHOh/TrabalhoDSII/blob/master/Diagrama%20de%20sequencia%204.jpg)
-![](https://github.com/StefanJHOh/TrabalhoDSII/blob/master/Diagrama%20de%20sequencia%206.jpg)
