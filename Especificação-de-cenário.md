@@ -74,6 +74,6 @@
 </table> `
 
 # Diagrama de sequência do fluxo principal
-![](https://github.com/StefanJHOh/TrabalhoDSII/blob/master/Diagrama%20de%20sequencia%201.jpg)
+![](https://github.com/StefanJHOh/TrabalhoDSII/blob/master/Diagrama%20de%20sequencia%201.1.jpg)
 ![](https://github.com/StefanJHOh/TrabalhoDSII/blob/master/Diagrama%20de%20sequencia%202.jpg)
 ![](https://github.com/StefanJHOh/TrabalhoDSII/blob/master/Diagrama%20de%20sequencia%203.jpg)
