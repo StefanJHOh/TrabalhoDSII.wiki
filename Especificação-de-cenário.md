@@ -1,4 +1,4 @@
-# Especificação de cenário - Consultar estoque
+# Especificação de cenário - Alterar estoque
 ## Regras de Negócio Casos de Uso
 ` <table style="width:100%">
   <tr>
