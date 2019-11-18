@@ -80,3 +80,5 @@
 
 # Protótipo da tela
 ![](https://github.com/StefanJHOh/TrabalhoDSII/blob/master/Prototipo.jpeg)
+
+# Diagrama de domínio do caso de uso
