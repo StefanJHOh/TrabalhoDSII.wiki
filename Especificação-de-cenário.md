@@ -123,4 +123,10 @@
 </table> `
 
 # Diagrama de sequência do fluxo principal
+![](https://github.com/StefanJHOh/TrabalhoDSII/blob/master/Diagrama%20de%20sequencia%201.jpg)
+![](https://github.com/StefanJHOh/TrabalhoDSII/blob/master/Diagrama%20de%20sequencia%201(1).jpg)
+![](https://github.com/StefanJHOh/TrabalhoDSII/blob/master/Diagrama%20de%20sequencia%201(2).jpg)
 
+# Diagrama de sequência dos fluxos alternativos
+![](https://github.com/StefanJHOh/TrabalhoDSII/blob/master/Diagrama%20de%20sequencia%204.jpg)
+![](https://github.com/StefanJHOh/TrabalhoDSII/blob/master/Diagrama%20de%20sequencia%206.jpg)
