@@ -1,4 +1,4 @@
-# Especificação de cenário - Lista de compras
+# Especificação de cenário - Lista do estoque
 ## Regras de Negócio Casos de Uso
 ` <table style="width:100%">
   <tr>
